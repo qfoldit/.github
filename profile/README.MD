@@ -83,37 +83,27 @@ The mission architecture is designed to preserve the purpose and constraints of 
 
 ## Standards and interoperability
 
-qFoldIT uses internal standards in much the same way that engineering teams use shared drawings, data formats, plug-and-socket interfaces, and quality checklists. They help different teams, software modules, scientific tools, and game engines describe things consistently and work together without losing meaning.
+Think of qFoldIT standards as shared labels, maps, plug-and-socket interfaces, and quality checklists. They let different teams, tools, and runtimes exchange information without losing its meaning.
 
-The main standards have distinct roles:
+| Standard family | Simple analogy and purpose | Status |
+|---|---|---|
+| **SOS, SKG and SEM** — Scientific Object Schema, Scientific Knowledge Graph, Scientific Execution Model | A data form, a relationship map, and a workflow: describe scientific objects, how they relate, and how work is carried out. | Internal architecture specifications |
+| **VBMA and UAG** — Voxel–Block–Molecular Architecture; Universal Assembly Graph | A modular building grammar and an engine-neutral blueprint for composing scientific worlds and moving them between supported runtimes. | VBMA–SOS–UAG integration is draft v0.1; UAG is an evolving internal architecture |
+| **FIC 1.0** — Foldnite Interoperability Contract | Shared plugs and sockets so Foldnite modules can exchange missions, objects, events, and results consistently. | Adopted internal requirement; end-to-end conformance is still being verified |
+| **QSIS Core 1.0** — qFoldIT Scientific Interoperability Standard | A common service contract so scientific tools describe capabilities, jobs, results, and provenance consistently. | Adopted internal requirement; each provider and operation needs qualification |
+| **Scientific Action Envelope 1.1 / Evidence 1.2** | A mission-bound work order and a controlled evidence record: keep authorised actions, validation, and evidence publication accountable and separate. | Internal contract versions; implementation and migration are tracked separately |
+| **Validation, runtime and release profiles** | Quality checks and compatibility checklists: assess the right scientific claim and record what each runtime is ready to support. | Internal policies and architecture; readiness varies by service and runtime |
+| **MCP provider, agent-skill and virtual-lab specifications** | Connector rules, reusable operating procedures, and lab-record templates for scientific tools, AI workflows, and virtual experiments. | A mix of drafts, schemas, and evolving implementations |
+| **Quantum service and gameplay standards** | A service catalogue and interaction rules for assessing, requesting, and presenting quantum-compute access in a mission. | Marketplace 1.0 is an internal requirement; gameplay runtime 0.1 is a draft |
+| **UAG-Asset and cross-cutting controls** | An asset passport and project-wide checklists for origin, rights, security, privacy, accessibility, safety, and quality. | Internal governance and release controls; scope-specific checks apply |
 
-| Standard | Simple analogy | What it is for | Status |
-|---|---|---|---|
-| **SOS — Scientific Object Schema** | A common ID card and data form | Describes scientific objects and their properties in a consistent way. | Internal architecture specification |
-| **SKG — Scientific Knowledge Graph** | A map connecting facts and relationships | Shows how scientific objects, claims, sources, and related knowledge connect. | Internal architecture specification |
-| **SEM — Scientific Execution Model** | A shared workflow or operating plan | Describes scientific operations, experiments, agents, constraints, and execution. | Internal architecture specification |
-| **VBMA — Voxel–Block–Molecular Architecture** | A modular building grammar | Provides a consistent way to compose scientific spaces and interactive worlds from reusable elements. | Draft integration standard v0.1 |
-| **UAG — Universal Assembly Graph** | An engine-neutral assembly blueprint | Packages a world or assembly so supported runtimes can interpret it without relying on one engine's native format. | Internal architecture and evolving implementation |
-| **FIC — Foldnite Interoperability Contract 1.0** | Shared plugs and sockets between platform modules | Defines common ways for Foldnite components to identify and exchange missions, objects, events, and results. | Adopted internal requirement; implementation conformance is still being verified |
-| **QSIS — qFoldIT Scientific Interoperability Standard 1.0** | A common service contract for scientific tools | Helps scientific providers describe capabilities, jobs, results, authority, and provenance consistently. | Adopted internal requirement; each provider and operation needs its own qualification |
-| **Scientific Action Envelope 1.1 and Evidence 1.2** | A mission-specific work order and controlled audit record | Bind important actions to an approved mission and keep evidence publication separate from tool execution. | Internal contract versions; implementation and migration are tracked separately |
-| **Validation profiles and Validation Fabric** | Quality checks chosen for the job | Match checks and reviewers to the scientific claim being assessed. | Internal validation architecture; service readiness varies |
-| **Runtime compatibility and release profiles** | Compatibility matrix and release checklist | Record what each engine/runtime supports and what must pass before a mission is released. | Internal policies and profiles; qualification is runtime- and version-specific |
-| **Scientific Agent Skill Package v0.1** | A reusable standard operating procedure for an AI agent | Packages bounded instructions and repeatable steps for approved scientific workflows. | Draft |
-| **Quantum service and gameplay standards** | A service catalogue and interaction rules | Describe how a mission may assess, request, and present quantum-compute services. | Marketplace standard 1.0 is an internal requirement; gameplay runtime 0.1 is a draft |
+### What the status means
 
-Other cross-cutting specifications cover scientific MCP provider integration, virtual-lab protocols and experiment records, asset origin and usage rights, and security, privacy, accessibility, safety, and quality controls. These help govern the full lifecycle—from source material and mission design to execution, review, and release.
+**Adopted internal requirement** means qFoldIT has approved a rule for systems it controls—not that ISO, IEC, IEEE, IETF, or another external body has ratified it, or that every implementation already passes. **Draft** means the design is still under review. **Architecture, schema, policy, or profile** describes a shared design or control; implementation and testing are assessed separately.
 
-### What these status labels mean
+For example, FIC 1.0 and QSIS Core 1.0 are adopted internally, but each Foldnite block or scientific provider still needs the relevant conformance checks. A provider does not become QSIS-conformant simply by supporting MCP. A version number identifies the specification, not universal deployment or certification.
 
-- **Adopted internal requirement** means qFoldIT has approved the specification for systems it controls. It does not mean an external standards body has approved it or that every component already conforms.
-- **Draft** means the design is published internally for review and may still change.
-- **Architecture / policy / profile** means a shared design rule or operational checklist; implementation and testing are assessed separately.
-- **Conformance and deployment** are recorded independently. For example, declaring a Foldnite block against FIC is not the same as passing executable end-to-end compatibility tests.
-
-These specifications are **qFoldIT's internal standards**, not ISO, IEC, IEEE, IETF or other external standards-body publications, and not regulatory certifications. A version number describes the specification; it is not a blanket claim that every connected tool, provider, runtime, or deployment has passed it. External providers are not QSIS-conformant merely because they support MCP.
-
-**MCP** is the open protocol through which AI applications can connect to external tools and resources. **FIC** provides shared interoperability rules across Foldnite modules; **QSIS** adds qFoldIT's scientific workflow and provider semantics. The detailed schemas, implementation rules, and conformance evidence remain in the controlled technical repositories and are shared as appropriate.
+**MCP** is the open protocol that lets AI applications connect to tools and resources. **FIC** defines shared interoperability across Foldnite modules; **QSIS** adds qFoldIT's scientific workflow and provider rules. Detailed schemas and implementation controls remain in the technical repositories and are shared as appropriate.
 
 ## Scientific execution, validation and evidence
 
