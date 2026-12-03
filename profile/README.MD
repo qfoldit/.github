@@ -3,11 +3,11 @@
 </a>
 
 <p align="center">
-  <img src="assets/img/LEGO_HERO_POST.png" alt="Foldnite — interactive scientific worlds and missions" width="100%"/>
+  <img src="assets/img/Foldnite_Ed.png" alt="Foldnite — interactive scientific worlds and missions" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="assets/img/Foldnite_Ed.png" alt="Foldnite — interactive scientific worlds and missions" width="100%"/>
+  <img src="assets/img/LEGO_HERO_POST.png" alt="Foldnite — interactive scientific worlds and missions" width="100%"/>
 </p>
 
 <p align="center">
