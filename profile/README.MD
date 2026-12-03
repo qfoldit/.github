@@ -10,97 +10,147 @@
   <img src="assets/img/Foldnite_Lego.png" alt="Foldnite — interactive scientific worlds and missions" width="100%"/>
 </p>
 
-
 # qFoldIT / Foldnite
 
-**From scientific task to standardized, executable and independently reviewable interactive mission.**
+**qFoldIT builds scientific mission infrastructure. Foldnite turns science into hands-on learning and interactive missions.**
 
-qFoldIT develops the standards and technology behind **Foldnite** — a modular platform that transforms scientific and industrial objectives into interactive missions and engine-adaptable gameplay experiences.
+**Foldnite — Scientific Learning System** is being developed as a connected physical and digital learning experience. It brings together a modular construction kit, structured educational programmes, collaborative scientific missions, and teacher-oriented learning tools.
 
-A Foldnite level is not an arbitrary game map. It is the interactive execution layer of a governed scientific task.
+**qFoldIT** develops the scientific and technical foundations behind this experience: mission architecture, interoperability standards, computational workflows, and governed validation. **Foldnite** turns those foundations into accessible learning, exploration, and interactive experiences.
 
-## Three differentiated Foldnite modules
+A Foldnite level is more than a game map: it is an interactive way to explore a structured scientific or educational task.
 
-| Module | Purpose |
+> Foldnite is an independent product concept. It is not affiliated with, endorsed by, or an official product of the LEGO Group or Epic Games. Images are illustrative and do not imply a commercial partnership, licence, certification, or product availability.
+
+## The Foldnite Scientific Learning System
+
+The learning experience connects three components:
+
+| Component | Purpose |
 |---|---|
-| **Scientific World & Assembly** | VBMA + SOS + SKG + SEM + UAG: scientific objects, knowledge, operations, spatial worlds and engine-neutral assembly |
-| **Scientific Validation Fabric** | Claim-specific diagnostics, reconciliation, independent scientific assessment and evidence hand-off |
-| **Popularization & Experience** | Pop culture, narrative, game design, characters, interaction, learning and science communication |
+| **Physical Construction Kit** | A reusable, hands-on way to explore scientific structures, spatial relationships, and selected concepts through physical modelling. |
+| **Educational Programmes** | Guided lessons, workshops, collaborative activities, educator resources, and assessment of learning outcomes. |
+| **Digital Scientific Missions** | Interactive experiences that connect scientific questions to exploration, problem-solving, teamwork, and reflection. |
 
-## Physical construction kit & hands-on learning
+The initial physical-kit concept focuses on **protein folding and molecular biology**. Learners can explore simplified representations of amino-acid chains, protein structure, and selected molecular interactions.
 
-Foldnite brings scientific learning into the physical world through a reusable, modular construction kit. The initial flagship concept focuses on **protein folding and molecular biology**, allowing learners to build simplified physical representations of amino-acid chains, backbone geometry, side-chain properties, secondary-structure motifs and selected molecular interactions.
+The physical model is an educational representation. Building or rearranging it does not, by itself, predict or prove a protein's native structure. Computational results are separate outputs and must be assessed using methods appropriate to the scientific question.
 
-| Learning component | Role |
-|---|---|
-| **Foldnite Construction Kit** | A tactile, reusable model for exploring molecular structure, spatial reasoning and scientific concepts through hands-on assembly |
-| **Digital Scientific Missions** | Interactive activities that connect each physical build to a guided question, challenge or experiment |
-| **Teacher & Learning Programmes** | Lesson plans, educator guidance, collaborative classroom activities, assessment rubrics and learner portfolios |
-| **qFoldIT Scientific Infrastructure** | Scientific tools, computational workflows, provenance and independent validation for claims that require computational assessment |
+The construction kit is at the design and development stage. Its final configuration, age guidance, manufacturing specification, and safety requirements remain subject to prototyping, educator feedback, and formal review. Physical-to-digital mission linking is part of the planned experience; advanced model recognition is a possible future enhancement, not a launch requirement.
 
-A typical learning sequence connects the physical and digital experience:
+## How learning works
+
+A typical learning experience moves from a question to a physical activity, a digital mission, and a learner explanation:
 
 ```text
-Scientific Question → Physical Build → Mission ID / QR or NFC
-                    → Digital Mission → Explore & Test
-                    → Learner Submission → Assessment & Reflection
+Scientific Question
+        → Physical Exploration
+        → Digital Mission
+        → Teamwork and Investigation
+        → Learner Submission
+        → Assessment and Reflection
 ```
 
-The kit is designed to make abstract molecular concepts tangible and to give learners a shared object around which to discuss, test and explain their ideas. Its physical models are educational representations: assembling a model does not, by itself, predict or prove a protein's native structure. Any computational scientific result remains a separate output and must be assessed using methods appropriate to the claim.
+Programmes are designed for schools, families, STEM centres, museums, universities, and science-outreach activities. They can be delivered as workshops, classroom modules, longer projects, or educator-led learning units.
 
-The first kit is a working product concept, not a frozen manufacturing specification. The current design reference is approximately **603 components**; final contents, age guidance, sourcing and safety requirements remain subject to prototyping, testing and compliance review. QR/NFC linking is a planned way to connect a kit or activity to its corresponding mission. Computer-vision recognition is a possible later enhancement, not a launch dependency.
+**Education programmes are the adoption pathway for the physical kits.** An institution can begin with a demonstration or supervised pilot, evaluate the learning experience, and then procure reusable kits, educator support, and relevant digital access for future cohorts. Additional classes and learning modules can create repeat use and further demand.
 
-**Education programmes are the adoption pathway for the physical kits.** A school or STEM centre can begin with a structured lesson or supervised pilot, evaluate the learning experience, and then procure reusable classroom kits together with the relevant digital access and teacher support. This creates a programme-led route to institutional kit sales, repeat use and expansion into additional mission packs. The purpose is to deliver genuine learning value—not artificial lock-in; digital-only activities can remain available where they are pedagogically appropriate.
+The purpose is to deliver genuine educational value—not artificial lock-in. Digital-only experiences may also be offered where they are appropriate to the learning objective.
 
-## Compiling science into interactive missions
+## Three coordinated platform capabilities
 
-The mission workflow connects a source objective to a controlled mission contract, standardized scientific objects, execution and experience design, and an engine-neutral runtime package.
+| Capability | Purpose |
+|---|---|
+| **Scientific World & Assembly** | A shared foundation for representing scientific objects, knowledge, operations, spatial worlds, and engine-neutral experiences. |
+| **Scientific Validation Fabric** | Governed assessment workflows, reconciliation, provenance, and evidence handling for scientific outputs. |
+| **Popularization & Experience** | Narrative, game design, characters, interaction, learning experiences, and science communication. |
+
+## From scientific objective to interactive mission
+
+The platform connects scientific or educational objectives to structured missions and suitable digital experiences:
 
 ```text
-Objective → Mission Inception → Protocol Lock
-         → Approved Mission Contract
-         → Scientific World + Experience
-         → Mission Compilation
-         → Engine / Runtime Adapter
-         → Interactive Mission
-         → Candidate Submission
-         → Independent Validation
-         → Evidence-backed Delivery
+Scientific / Educational Objective
+        → Mission Design
+        → Scientific World + Learning Experience
+        → Mission Compilation
+        → Web / Game / Standalone Runtime
+        → Learner or Participant Submission
+        → Assessment, Validation and Evidence
 ```
 
-The compiler is designed to preserve scientific identity, constraints and validation requirements while translating the approved task into an interactive level. The runtime presents the mission; it does not define scientific truth.
+The mission architecture is designed to preserve the purpose and constraints of a task across different experiences. A game or visualisation presents the activity; it does not, by itself, establish scientific truth.
 
-## Standards make the platform interoperable
+## Standards and interoperability
 
-- **SOS / SKG / SEM** standardize scientific objects, knowledge relationships and execution semantics.
-- **VBMA / UAG** provide a common basis for spatial world construction and engine-neutral assembly.
-- **FIC 1.0** defines the shared interoperability contract for every Foldnite block.
-- **QSIS Core 1.0** standardizes scientific capabilities, jobs, data, provenance and provider authority across Scientific MCPs and other scientific interfaces.
-- **Scientific Action Envelope and Evidence standards** bind consequential actions to mission context and keep validation evidence separate from provider output.
-- **Runtime, validation and release profiles** define how adapters and scientific claims are assessed.
+qFoldIT develops a connected set of internal standards and specifications to support consistent scientific representation, interoperability, execution, and evidence handling:
 
-MCP is a transport and tool-discovery protocol. QSIS supplies the scientific interoperability semantics. This prevents each lab, model provider or scientific tool from becoming a bespoke integration that only one agent or application understands.
+- **SOS / SKG / SEM** — foundations for scientific objects, knowledge relationships, and execution semantics.
+- **VBMA / UAG** — foundations for spatial representation, assembly, and engine-neutral experiences.
+- **FIC 1.0** — a shared interoperability framework for Foldnite components.
+- **QSIS Core 1.0** — a common scientific capability and workflow framework, including data and provenance concepts.
+- **Scientific Action Envelope and Evidence standards** — mission context, accountable actions, and traceable evidence.
+- **Runtime, validation, and release profiles** — consistency and qualification across supported environments.
 
-The standards are internal qFoldIT requirements, open to implementation and review; they are not presented as formal external standards-body ratification. Draft specifications and implementation-specific qualifications are labelled in the [UAG-SOS registry](https://github.com/qfoldit/UAG-SOS).
+These are qFoldIT specifications and internal architecture requirements; they are not represented as formal ratification by an external standards body or as third-party certification. This public overview intentionally stays at the conceptual level. Detailed schemas, implementation rules, and technical controls are maintained separately and shared as appropriate.
 
-## Scientific validation is separate from execution
+**MCP** provides a standard way for AI applications to interact with external capabilities such as tools and resources. **QSIS** adds qFoldIT's scientific workflow and interoperability semantics. Together, they are intended to reduce bespoke integrations and make scientific capabilities easier to connect consistently.
 
-A successful computation is not automatically a valid scientific result. Foldnite separates:
+## Scientific execution, validation and evidence
 
-**Execution → Independent validation → Evidence publication → Customer acceptance.**
+Scientific computation and scientific validation are separate responsibilities.
 
-The validator must be appropriate to the scientific claim. The component that generates a candidate cannot approve its own result. The evidence boundary verifies the mission, validator authority, artifact identity and provenance before issuing a trusted record.
+qFoldIT is designed to keep computational execution, assessment, provenance, and evidence handling within governed workflows. Validation must be appropriate to the scientific claim and must not be confused with a game score, visual result, or successful software process.
+
+External independent scientific review is used where it is explicitly commissioned or agreed. The presence of a validation architecture does not, by itself, imply external certification or endorsement.
+
+## Technology and runtime approach
+
+Foldnite is designed to work across suitable environments rather than depend on a single game engine:
+
+- **UEFN / Unreal** can provide immersive, collaborative, and multiplayer experiences where platform rules and technical requirements permit.
+- **Web and standalone experiences** provide accessible routes for learning, teacher workflows, and institutional use.
+- **Virtual-lab and scientific interfaces** can support selected practical and computational activities.
+- **qFoldIT services and scientific integrations** manage approved workflows outside the game client.
+
+Scientific computation and authoritative validation are not responsibilities of the game client. The underlying mission and learning objectives should remain usable when a particular runtime is unavailable.
 
 ## Platform services
 
-Mission Control and compilation, Scientific MCP Mesh, Human–AI Collective Work, Mission Runtime and Toolbelts, Evidence & Provenance, Enterprise Governance, and Standards & Conformance support the three differentiated product modules as one interoperable system.
+The wider qFoldIT platform brings together:
 
-## Explore the platform
+- Mission Control and Compilation.
+- Scientific MCP Mesh and tool integrations.
+- Human–AI Collective Work.
+- Mission Runtime and Toolbelts.
+- Evidence and Provenance.
+- Enterprise Governance.
+- Standards and Conformance.
 
-- [Mission and control plane — UEFN-QFOLDIT](https://github.com/qfoldit/UEFN-QFOLDIT)
-- [Standards, schemas and conformance — UAG-SOS](https://github.com/qfoldit/UAG-SOS)
-- [Scientific environments and level production — RANDOM42](https://github.com/qfoldit/RANDOM42)
-- [Enterprise governance — CORPORATE_APP](https://github.com/qfoldit/CORPORATE_APP)
-- [Scientific validation boundary — OPENSTRUCTURE](https://github.com/qfoldit/OPENSTRUCTURE)
+These capabilities support the Foldnite learning experience and other scientific mission applications. Their implementation and deployment status may differ by component.
 
-**qFoldIT standardizes the scientific workflow. Foldnite compiles it into an interactive mission. Independent validation keeps the result accountable.**
+## Commercial and institutional model
+
+The intended model combines:
+
+- Physical construction kits.
+- Educational programmes and facilitated workshops.
+- Teacher and classroom digital access.
+- Additional mission and curriculum modules.
+- Institutional licensing, deployment, and integration.
+- Sponsored educational and scientific outreach programmes.
+
+For institutions, the programme provides the learning framework and a practical route to adoption; reusable kits support classroom delivery; digital missions and teacher tools support continued use. Product availability, pricing, and deployment terms are subject to validation and agreement.
+
+## Explore qFoldIT
+
+- [qFoldIT public website](https://qfoldit.github.io/)
+- [qFoldIT on GitHub](https://github.com/qfoldit)
+
+Further technical documentation and implementation repositories are maintained separately. Access to non-public project materials is provided through appropriate collaboration arrangements.
+
+## Status and governance
+
+Foldnite combines an established qFoldIT technical context with product concepts and work at different stages of development. Public descriptions distinguish between current capabilities, prototypes, design proposals, and planned features. No external partnership, licence, certification, or institutional deployment should be inferred unless it is separately documented and authorised for public disclosure.
+
+**qFoldIT develops the scientific infrastructure. Foldnite turns it into hands-on learning and interactive missions. Scientific integrity, accountable workflows, and meaningful learning remain central to both.**
