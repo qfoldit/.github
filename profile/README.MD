@@ -7,6 +7,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/img/Foldnite_Ed.png" alt="Foldnite — interactive scientific worlds and missions" width="100%"/>
+</p>
+
+<p align="center">
   <img src="assets/img/Foldnite_Lego.png" alt="Foldnite — interactive scientific worlds and missions" width="100%"/>
 </p>
 
