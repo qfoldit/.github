@@ -1,6 +1,3 @@
-
-# Epic AI MEGAJAM 2026
-
 <p align="center">
   <img src="assets/img/LEGO_HERO_POST.png" alt="Foldnite — interactive scientific worlds and missions" width="100%"/>
 </p>
@@ -28,6 +25,31 @@ A Foldnite level is not an arbitrary game map. It is the interactive execution l
 | **Scientific World & Assembly** | VBMA + SOS + SKG + SEM + UAG: scientific objects, knowledge, operations, spatial worlds and engine-neutral assembly |
 | **Scientific Validation Fabric** | Claim-specific diagnostics, reconciliation, independent scientific assessment and evidence hand-off |
 | **Popularization & Experience** | Pop culture, narrative, game design, characters, interaction, learning and science communication |
+
+## Physical construction kit & hands-on learning
+
+Foldnite brings scientific learning into the physical world through a reusable, modular construction kit. The initial flagship concept focuses on **protein folding and molecular biology**, allowing learners to build simplified physical representations of amino-acid chains, backbone geometry, side-chain properties, secondary-structure motifs and selected molecular interactions.
+
+| Learning component | Role |
+|---|---|
+| **Foldnite Construction Kit** | A tactile, reusable model for exploring molecular structure, spatial reasoning and scientific concepts through hands-on assembly |
+| **Digital Scientific Missions** | Interactive activities that connect each physical build to a guided question, challenge or experiment |
+| **Teacher & Learning Programmes** | Lesson plans, educator guidance, collaborative classroom activities, assessment rubrics and learner portfolios |
+| **qFoldIT Scientific Infrastructure** | Scientific tools, computational workflows, provenance and independent validation for claims that require computational assessment |
+
+A typical learning sequence connects the physical and digital experience:
+
+```text
+Scientific Question → Physical Build → Mission ID / QR or NFC
+                    → Digital Mission → Explore & Test
+                    → Learner Submission → Assessment & Reflection
+```
+
+The kit is designed to make abstract molecular concepts tangible and to give learners a shared object around which to discuss, test and explain their ideas. Its physical models are educational representations: assembling a model does not, by itself, predict or prove a protein's native structure. Any computational scientific result remains a separate output and must be assessed using methods appropriate to the claim.
+
+The first kit is a working product concept, not a frozen manufacturing specification. The current design reference is approximately **603 components**; final contents, age guidance, sourcing and safety requirements remain subject to prototyping, testing and compliance review. QR/NFC linking is a planned way to connect a kit or activity to its corresponding mission. Computer-vision recognition is a possible later enhancement, not a launch dependency.
+
+**Education programmes are the adoption pathway for the physical kits.** A school or STEM centre can begin with a structured lesson or supervised pilot, evaluate the learning experience, and then procure reusable classroom kits together with the relevant digital access and teacher support. This creates a programme-led route to institutional kit sales, repeat use and expansion into additional mission packs. The purpose is to deliver genuine learning value—not artificial lock-in; digital-only activities can remain available where they are pedagogically appropriate.
 
 ## Compiling science into interactive missions
 
